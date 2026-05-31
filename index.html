@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Oh Yejin p5.js Portfolio</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  min-height:100vh;
+  background:linear-gradient(135deg,#0f172a,#1e293b);
+  color:white;
+  font-family:'Segoe UI',sans-serif;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:30px;
+}
+
+h1{
+  font-size:2rem;
+  margin-bottom:8px;
+}
+
+.subtitle{
+  color:#cbd5e1;
+  margin-bottom:30px;
+}
+
+#projects{
+  display:grid;
+  grid-template-columns:300px 300px;
+  gap:24px;
+}
+
+.cell{
+  width:300px;
+  background:white;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+  transition:0.3s;
+}
+
+.cell:hover{
+  transform:translateY(-5px);
+}
+
+.preview{
+  width:300px;
+  height:200px;
+  overflow:hidden;
+  background:white;
+}
+
+.preview iframe{
+  display:block;
+  width:600px;
+  height:400px;
+  border:none;
+  transform:scale(0.5);
+  transform-origin:top left;
+}
+
+.label{
+  text-align:center;
+  padding:12px;
+  font-weight:600;
+  color:#111827;
+  border-top:1px solid #e5e7eb;
+}
+
+footer{
+  margin-top:30px;
+  color:#94a3b8;
+  font-size:0.9rem;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎨 My p5.js Portfolio</h1>
+<p class="subtitle">Creative Coding Projects</p>
+
+<main id="projects">
+
+  <div class="cell">
+    <div class="preview">
+      <iframe src="sample1/index.html"></iframe>
+    </div>
+    <div class="label">Assignment 1</div>
+  </div>
+
+  <div class="cell">
+    <div class="preview">
+      <iframe src="sample4/index.html"></iframe>
+    </div>
+    <div class="label">Assignment 4</div>
+  </div>
+
+  <div class="cell">
+    <div class="preview">
+      <iframe src="sample2/index.html"></iframe>
+    </div>
+    <div class="label">Assignment 2</div>
+  </div>
+
+  <div class="cell">
+    <div class="preview">
+      <iframe src="sample3/index.html"></iframe>
+    </div>
+    <div class="label">Assignment 3</div>
+  </div>
+
+</main>
+
+<footer>
+  © 2026 Oh Yejin · p5.js Portfolio
+</footer>
+
+</body>
+</html>
